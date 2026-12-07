@@ -5,7 +5,7 @@
 .hero{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;height:100vh;height:100dvh;padding:1.5rem 2.5rem 2.5rem;overflow:hidden}
 .hero__scene{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
 .hero__photo{display:block;width:100%;height:max(calc(100% + 6.25vw),62.5vw);object-fit:cover;position:absolute;top:0;--photo-travel:min(-6.25vw,calc(100vh - 62.5vw));--photo-travel:min(-6.25vw,calc(100dvh - 62.5vw));}
-.is-ready .hero__photo{animation:photo-drift var(--photo-duration) ease-in-out var(--intro-delay) both;will-change:transform}
+.is-ready .hero__photo{animation:photo-drift var(--photo-duration) cubic-bezier(.22,1,.36,1) var(--intro-delay) both;will-change:transform}
 @keyframes photo-drift{to{transform:translate3d(0,var(--photo-travel),0)}}
 .header{display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
 .brand{display:flex;align-items:center;gap:1.25rem;height:4rem;padding:.5rem 1.25rem;background:#fff;color:var(--ink);border-radius:var(--radius)}
@@ -27,10 +27,10 @@
 .cta__label{display:block;transition:transform .5s var(--ease)}
 .cta__icon{position:absolute;right:1.5rem;display:flex;align-items:center;justify-content:center;width:1.5rem;height:1.5rem;transition:transform .3s var(--ease)}
 .cta__icon img{width:1.5rem;height:1.5rem}
-.cta__icon--incoming{right:auto;left:1.5rem;transform:translateX(-4rem);transition:transform .35s var(--ease)}
+.cta__icon--incoming{right:auto;left:1.5rem;transform:translateX(-4rem);transition:transform .3s var(--ease)}
 .cta:is(:hover,:focus-visible) .cta__label{transform:translateX(2.5rem)}
 .cta:is(:hover,:focus-visible) .cta__icon--outgoing{transform:translateX(4rem)}
-.cta:is(:hover,:focus-visible) .cta__icon--incoming{transform:translateX(0);transition-delay:.18s}
+.cta:is(:hover,:focus-visible) .cta__icon--incoming{transform:translateX(0)}
 .intro{margin-top:auto;padding-top:2rem}h1{margin:0 0 2.5rem;font-size:5.625rem;line-height:1;font-weight:700;letter-spacing:-.02em}.line{display:block;overflow:hidden}.line>span{display:block;white-space:nowrap}
 .motion-enabled .line>span{transform:translateY(110%)}.motion-enabled.is-ready .line>span{animation:line-reveal var(--line-duration) var(--ease) both;animation-delay:var(--intro-delay)}.motion-enabled.is-ready .line:nth-child(2)>span{animation-delay:calc(var(--intro-delay) + var(--line-stagger))}.motion-enabled.is-ready .line:nth-child(3)>span{animation-delay:calc(var(--intro-delay) + var(--line-stagger) + var(--line-stagger))}
 @keyframes line-reveal{to{transform:translateY(0)}}
