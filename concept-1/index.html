@@ -1,16 +1,41 @@
 <!doctype html>
 <html lang="ru">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="robots" content="noindex, nofollow">
-    <title>Концепция 1 — НЦСД</title>
-  </head>
-  <body>
-    <main>
-      <a href="../">Все концепции</a>
-      <h1>Концепция 1</h1>
-      <p>Первый экран будет добавлен по дизайн-макету.</p>
-    </main>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#010f1c">
+  <title>НЦСД — концепция 1</title>
+  <link rel="preload" href="../onest/WOFF/OnestBold1602-hint.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="../onest/WOFF/OnestMedium1602-hint.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <main class="hero">
+    <div class="hero__scene" aria-hidden="true">
+      <img class="hero__photo" src="./assets/hero-1920.webp" srcset="./assets/hero-1920.webp 1920w, ./assets/hero-2880.webp 2880w, ./assets/hero-3840.webp 3840w" sizes="100vw" width="3840" height="2400" alt="" fetchpriority="high">
+    </div>
+    <header class="header">
+      <div class="brand" aria-label="НЦСД — Независимый центр списания долгов">
+        <div class="brand__name"><span class="brand__icon"><img src="./assets/logo.svg" width="32" height="32" alt=""></span><span>НЦСД</span></div>
+        <span class="brand__divider"><img src="./assets/divider.svg" alt=""></span>
+        <span class="brand__caption">Независимый центр<br>списания долгов</span>
+      </div>
+      <div class="header__right">
+        <nav class="nav" aria-label="Главное меню">
+          <button type="button">Услуги</button><button type="button">О компании</button><button type="button">Блог</button><button type="button">Для партнеров</button><button type="button">Контакты</button>
+        </nav>
+        <button class="cta cta--gradient" type="button"><span>Бесплатная консультация</span><span class="cta__icon"><img src="./assets/arrow-white.svg" width="24" height="24" alt=""></span></button>
+      </div>
+    </header>
+    <section class="intro" aria-labelledby="hero-title">
+      <h1 id="hero-title" aria-label="Юридическая помощь по вопросам банкротства для граждан и бизнеса"><span class="line" aria-hidden="true"><span>Юридическая помощь</span></span><span class="line" aria-hidden="true"><span>по вопросам банкротства</span></span><span class="line" aria-hidden="true"><span>для граждан и бизнеса</span></span></h1>
+      <div class="intro__bottom">
+        <p>Разберём вашу ситуацию, объясним условия,<br>риски и стоимость. Сопроводим процедуру<br>в удобном формате.</p>
+        <button class="cta cta--white" type="button"><span>Бесплатная консультация</span><span class="cta__icon"><img src="./assets/arrow-dark.svg" width="24" height="24" alt=""></span></button>
+      </div>
+    </section>
+  </main>
+</body>
 </html>
