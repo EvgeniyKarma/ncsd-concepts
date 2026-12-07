@@ -6,7 +6,7 @@
 .hero__scene{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
 .hero__photo{display:block;width:100%;height:max(calc(100% + 6.25vw),62.5vw);object-fit:cover;position:absolute;top:0;--photo-travel:min(-6.25vw,calc(100vh - 62.5vw));--photo-travel:min(-6.25vw,calc(100dvh - 62.5vw));}
 .is-ready .hero__photo{animation:photo-drift var(--photo-duration) cubic-bezier(.22,1,.36,1) var(--intro-delay) both;will-change:transform}
-@keyframes photo-drift{to{transform:translate3d(0,var(--photo-travel),0)}}
+@keyframes photo-drift{to{transform:translate3d(0,calc(var(--photo-travel) / 2),0)}}
 .header{display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
 .brand{display:flex;align-items:center;gap:1.25rem;height:4rem;padding:.5rem 1.25rem;background:#fff;color:var(--ink);border-radius:var(--radius)}
 .brand__name{display:flex;align-items:center;gap:.625rem;font-size:2rem;line-height:1;letter-spacing:-.03em;white-space:nowrap}
